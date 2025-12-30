@@ -1,0 +1,1 @@
+if you get banned on an acc and join roblox it will say that you are not allowed to join and unauthorized access run this file then u will be logged out but use a diff acc that is not banned or create a new account and u will be able to use it without it saying unauthorized access
